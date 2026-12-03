@@ -1,6 +1,11 @@
 """Public interface for the sec8-kyverno-policy exercise."""
 
 from .policy import (
+    API_VERSION,
+    KINDS,
+    MAX_POLICIES,
+    MAX_RULES,
+    STAGES,
     advance,
     apply_mutation,
     evaluate_policies,
@@ -22,4 +27,9 @@ __all__ = [
     "advance",
     "rollback",
     "run_admission",
+    "STAGES",
+    "API_VERSION",
+    "KINDS",
+    "MAX_POLICIES",
+    "MAX_RULES",
 ]
